@@ -5,6 +5,10 @@ A customer analytics project built using **Python (Pandas), MySQL, SQL, and Powe
 **Author:** Yash Choudhary  
 **Tools:** Python (Pandas), MySQL, SQL, Power BI
 
+🌐 **Live Project Website:** [View Interactive Project](https://stunning-toffee-10b24f.netlify.app/)
+
+📊 **Dataset Source:** [Online Retail Customer Classification Dataset – Kaggle](https://www.kaggle.com/datasets/rohit8527kmr7518/online-retail-customer-classification-dataset)
+
 ---
 
 ## Table of Contents
@@ -57,7 +61,7 @@ The objective of this project is to understand customer behaviour and answer the
 
 ## 3. Dataset
 
-- **Source:** Retail Customer Segmentation Dataset from Kaggle.
+- **Source:** [Online Retail Customer Classification Dataset – Kaggle](https://www.kaggle.com/datasets/rohit8527kmr7518/online-retail-customer-classification-dataset)
 - **Total Records:** 50,000 customers.
 - **Rows:** 50,000.
 - **Customer ID:** Unique identifier for each customer.
@@ -100,8 +104,6 @@ The objective of this project is to understand customer behaviour and answer the
 ---
 
 ## 5. Project Workflow
-
-The project follows this workflow:
 
 ```text
 Kaggle Dataset
@@ -379,5 +381,9 @@ For a detailed explanation of the analysis, findings, and dashboard, refer to:
 **Yash Choudhary**
 
 GitHub: [YashC001](https://github.com/YashC001)
+
+Live Website: [Retail Customer Segmentation Analysis](https://stunning-toffee-10b24f.netlify.app/)
+
+Dataset: [Kaggle – Online Retail Customer Classification Dataset](https://www.kaggle.com/datasets/rohit8527kmr7518/online-retail-customer-classification-dataset)
 
 **Project Tools:** Python | Pandas | MySQL | SQL | Power BI
